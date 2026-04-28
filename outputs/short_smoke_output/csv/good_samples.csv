@@ -1,0 +1,2 @@
+﻿group_id,data_file,ref_file,file_name,status,reason,std_ut1,std_ut2,outlier_count_ut1,outlier_count_ut2,outlier_ratio_ut1,outlier_ratio_ut2,is_good
+bobi1,D:\HeartDecode\outline-PPGtoHR-main\python_notebook_base\outputs\short_smoke_input\multi_bobi1.csv,D:\HeartDecode\outline-PPGtoHR-main\python_notebook_base\outputs\short_smoke_input\multi_bobi1_ref.csv,multi_bobi1.csv,good,ok,0.2109960175905044,0.2512933791937713,6,5,0.006,0.005,True
